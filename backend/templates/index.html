@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CyberSafe: cyber crime awareness</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><b>CyberSafe</b><nav><a href="#check">Check a message</a><a href="#types">Scams</a><a href="#report">Report</a></nav></header>
+<p class="alert">Lost money to fraud? Call <a href="tel:1930">1930</a> now and file at <a href="https://cybercrime.gov.in">cybercrime.gov.in</a>. This is a student project, not a government site.</p>
+<main>
+<section id="check">
+<h1>Got a suspicious message? Check it before you click.</h1>
+<textarea id="msg" rows="5" maxlength="2000" aria-label="Message" placeholder="Paste the SMS, email or link here"></textarea>
+<button id="checkBtn">Check message</button>
+<div id="result" aria-live="polite"></div>
+</section>
+<section id="types">
+<h2>Common scams</h2>
+<details><summary>UPI fraud</summary><p>You never need to enter your UPI PIN to receive money.</p></details>
+<details><summary>Phishing</summary><p>Fake links copy bank or delivery sites. Type the address yourself.</p></details>
+<details><summary>OTP scam</summary><p>A caller asks for your OTP. Never share it with anyone.</p></details>
+<details><summary>Fake job offer</summary><p>You are asked to pay a fee to get a job. Stop and verify the company.</p></details>
+<details><summary>Identity theft</summary><p>Share ID copies only when needed, and write the purpose on them.</p></details>
+</section>
+<section id="report">
+<h2>Record an incident (practice form)</h2>
+<p>This saves to the project database only. It does not reach the police. Do not enter real personal details.</p>
+<form id="form">
+<label>Type<select name="type"><option>UPI fraud</option><option>Phishing</option><option>OTP scam</option><option>Fake job offer</option><option>Identity theft</option></select></label>
+<label>What happened<textarea name="details" rows="4" required maxlength="1000"></textarea></label>
+<button>Save record</button>
+</form>
+<p id="saved" aria-live="polite"></p>
+</section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
